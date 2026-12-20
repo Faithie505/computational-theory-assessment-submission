@@ -13,6 +13,10 @@ To download the necessary extentions, enter:
 
 *pip install -r requirements.txt*
 
+Or if on a Mac:
+
+*python3 -m pip install -r requirements.txt*
+
 Lastly, to run the jupyter notebook exercise, type:
 
 *jupyter notebook problems.ipynb*
